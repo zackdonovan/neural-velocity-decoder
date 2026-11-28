@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-11-28T19:35:23.481483+00:00",
+  "verification_scope": "Packaged file integrity, model artifact hashes, full saved-inference replay and published metrics; not a new held-out experiment or full retraining.",
+  "distributed_files_checked": 66,
+  "models_replayed": 9,
+  "evaluation_rows": 2752,
+  "max_prediction_difference": 0.0,
+  "model_prediction_differences": {
+    "ridge_current": 0.0,
+    "ridge_history": 0.0,
+    "tcn_seed7": 0.0,
+    "tcn_seed23": 0.0,
+    "tcn_seed51": 0.0,
+    "tcn_ensemble": 0.0,
+    "trees": 0.0,
+    "blend": 0.0,
+    "fit_mean": 0.0
+  },
+  "max_mse_difference": 0.0,
+  "truth_supplied_to_model": false,
+  "models_retrained": false,
+  "network_access": false,
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  },
+  "python": "3.12.14",
+  "platform": "Linux",
+  "remaining_limits": [
+    "One subject/session, source-selected successful trials, offline movement-onset alignment.",
+    "New-source training, not zero-shot cross-animal transfer or online/clinical control.",
+    "This run verifies saved inference on the reported platform, not full retraining or portability to other platforms."
+  ]
+}

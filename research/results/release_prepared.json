@@ -1,0 +1,117 @@
+{
+  "input_sha256": {
+    "data/fit.npz": "9ec19afe3546d516b84913b5860573565133e84596cbd586b5da339c589aa637",
+    "data/validation.npz": "46390f5838d7221efad043118aa21e69bc1839ec3df99ac7a6ec3227ab061469",
+    "data/evaluation.npz": "57aa5ec4d4604ffd5b14d8d14c4daf840faaa10d16ab2d7ba714464a11f97cc3",
+    "data/TRIAL_LEDGER.json": "b6121460efefc7af7e91ea6e65e869206630156125b2a165e6833206dd7b4fc9",
+    "scores/predictions.npz": "040f1e589428057fd302bf02e2eaccb840d5f8e26b739e3ac02f249a6e3d8c91",
+    "models/validation.npz": "28b97505e84a785b6eecff25f29ed5a2d267d0485b8831794c72924c3fc85321"
+  },
+  "numpy": "2.3.5",
+  "scope": "Post hoc diagnostics on exposed prepared arrays. Phase and condition templates use audit metadata.",
+  "splits": {
+    "fit": {
+      "trials": 1032,
+      "rows": 8256,
+      "gap_seconds": null
+    },
+    "validation": {
+      "trials": 343,
+      "rows": 2744,
+      "gap_seconds": 5.873999999999796
+    },
+    "evaluation": {
+      "trials": 344,
+      "rows": 2752,
+      "gap_seconds": 2.713999999999942
+    }
+  },
+  "diagnostics": {
+    "validation": {
+      "unseen_condition_phase_rows": 0,
+      "metrics": {
+        "fit_mean": {
+          "mse": 120318.21235623417,
+          "rmse_mm_s": 346.86915740122265,
+          "mean_coordinate_r2": -0.000447633026401828
+        },
+        "phase_template": {
+          "mse": 117360.90274493633,
+          "rmse_mm_s": 342.5797757383473,
+          "mean_coordinate_r2": 0.021828506120530722
+        },
+        "condition_phase_template": {
+          "mse": 11051.064367365556,
+          "rmse_mm_s": 105.1240427655137,
+          "mean_coordinate_r2": 0.9056792369857398
+        },
+        "ridge_history": {
+          "mse": 31081.707351402816,
+          "rmse_mm_s": 176.30004920987065,
+          "mean_coordinate_r2": 0.7374642171383057
+        },
+        "trees": {
+          "mse": 34129.4270294887,
+          "rmse_mm_s": 184.74151409331012,
+          "mean_coordinate_r2": 0.7130439114329263
+        },
+        "tcn_ensemble": {
+          "mse": 19239.057180430267,
+          "rmse_mm_s": 138.70492846481795,
+          "mean_coordinate_r2": 0.8359371408957633
+        }
+      }
+    },
+    "evaluation": {
+      "unseen_condition_phase_rows": 0,
+      "metrics": {
+        "fit_mean": {
+          "mse": 123488.88515667431,
+          "rmse_mm_s": 351.40985352814783,
+          "mean_coordinate_r2": -0.002500892024460244
+        },
+        "phase_template": {
+          "mse": 121720.80194993928,
+          "rmse_mm_s": 348.8850841608728,
+          "mean_coordinate_r2": 0.01095893414982585
+        },
+        "condition_phase_template": {
+          "mse": 11208.929750976768,
+          "rmse_mm_s": 105.87223314437439,
+          "mean_coordinate_r2": 0.9072462227722096
+        },
+        "ridge_history": {
+          "mse": 31230.94861559075,
+          "rmse_mm_s": 176.72280162896567,
+          "mean_coordinate_r2": 0.7431616779061645
+        },
+        "trees": {
+          "mse": 34366.62218372597,
+          "rmse_mm_s": 185.3823675103055,
+          "mean_coordinate_r2": 0.7169568491919471
+        },
+        "tcn_ensemble": {
+          "mse": 19960.282724426153,
+          "rmse_mm_s": 141.28086467893007,
+          "mean_coordinate_r2": 0.8343607991746073
+        }
+      }
+    }
+  },
+  "evaluation_comparison": {
+    "tcn_trial_wins_vs_history_ridge": 302,
+    "tcn_relative_mse_gain_vs_history_ridge": 0.36088131775600907,
+    "tcn_relative_mse_gain_vs_condition_phase": -0.7807483112013238,
+    "blend_identical_to_tcn_ensemble": true
+  },
+  "tcn_matched_trial_shuffle": {
+    "matched_trials": 335,
+    "matched_rows": 2680,
+    "seed": 20261128,
+    "repeats": 100,
+    "paired_mse": 19933.25705027436,
+    "shuffled_mse_median": 29286.378649406957,
+    "shuffled_mse_min": 28376.957485866904,
+    "shuffled_mse_max": 30246.094717438664
+  }
+}
